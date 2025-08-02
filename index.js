@@ -42,8 +42,9 @@ app.post('/create-bill', async (req, res) => {
       { headers: { 'Content-Type': 'application/x-www-form-urlencoded' } }
     );
 
-    console.log('ToyyibPay response:', response.data); // Debug log
-
+// Tambah ni untuk debug
+console.log('ToyyibPay response:', response.data);
+    
     const billCode = response.data[0]?.BillCode;
 
     // Kalau berjaya
